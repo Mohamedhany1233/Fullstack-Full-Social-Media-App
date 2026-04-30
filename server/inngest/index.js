@@ -8,7 +8,7 @@ const syncUserCreation = inngest.createFunction(
   {
     id: "sync-user-from-clerk",
     triggers: {
-      event: "clerk/user.created",
+      event: "user.created",
     },
   },
   async ({ event }) => {
@@ -43,7 +43,7 @@ const syncUserUpdation = inngest.createFunction(
   {
     id: "update-user-from-clerk",
     triggers: {
-      event: "clerk/user.updated",
+      event: "user.updated",
     },
   },
   async ({ event }) => {
@@ -66,7 +66,7 @@ const syncUserDeletion = inngest.createFunction(
   {
     id: "delete-user-from-clerk",
     triggers: {
-      event: "clerk/user.deleted",
+      event: "user.deleted",
     },
   },
   async ({ event }) => {
