@@ -6,7 +6,7 @@ const connectDB = async () => {
       console.log("Database Connected"),
     );
 
-    await mongoose.connect(`${process.env.MONGODB_URL}/pingup`);
+    await mongoose.connect(process.env.MONGODB_URL);
   } catch (e) {
     console.log(e.message);
   }
